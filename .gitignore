@@ -1,0 +1,14 @@
+# Node modules
+node_modules/
+
+# Expo-specific
+.expo/
+.expo-shared/
+
+# Build outputs
+dist/
+build/
+*.log
+
+# Package lock (opsiyonel)
+package-lock.json
